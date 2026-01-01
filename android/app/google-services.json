@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "901417881670",
+    "project_id": "fir-noor-database",
+    "storage_bucket": "fir-noor-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901417881670:android:97fd591dbd6e4fca5c7a47",
+        "android_client_info": {
+          "package_name": "com.example.sql_work"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhWnVC3PPeY02iQyqH0lioBNuDVgDm_p4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
